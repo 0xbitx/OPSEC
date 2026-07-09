@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2lhOTgydGd4OXdhOWppZ2hxYmw1NDZlaWh0YjFiZm1wYWlyZDBtcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/0H7amEwdOgyeuqqBRH/giphy.gif", width="500", height="500">
+<img src="https://github.com/user-attachments/assets/3a1b4bca-119b-4aac-b91d-3dec22393db5", width="400", height="400">
 </p>
 
 <h1 align="center">OPSEC & OSINT — The Operator's Bible</h1>
