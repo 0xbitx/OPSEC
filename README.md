@@ -1319,9 +1319,11 @@ Data brokers aggregate public records, purchase histories, social media scrapes,
 # Similar to Optery. Human-assisted opt-outs for stubborn brokers.
 # https://joindeleteme.com
 
-# --- Self-hosted: databroker-removal ---
-# Open source script for DIY opt-outs on common broker sites
-# https://github.com/your-username/databroker-removal
+# --- F*ck Data Brokers (free, MIT, local) ---
+# Prepares public-registry removal requests and can send them through your own mailbox.
+# It does not search broker sites or prove deletion; review recipients and fields,
+# then verify outcomes.
+# https://databrokers.dev/
 
 # Manual approach (free):
 # 1. List all data broker sites (see table above + IntelTechniques list)
